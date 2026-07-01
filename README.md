@@ -18,3 +18,6 @@ Notes:
 ```bash
 python bot.py
 ```
+or use
+
+```start.bat```
